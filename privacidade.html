@@ -192,7 +192,9 @@
         anúncio nosso e de qual, e para medir as campanhas nas redes de anúncios em que divulgamos o
         jogo. A Tenjin recebe: o endereço IP e o país; a instalação e as sessões de jogo; o ID de
         publicidade do Android e o ajuste que limita o rastreamento de anúncios; o app set ID; um
-        identificador de instalação que o SDK da Tenjin gera ao acaso; o referenciador de
+        identificador de instalação que o SDK da Tenjin gera ao acaso; o ID de instância do app do
+        Firebase (o identificador do Analytics da seção 3.2), que o SDK da Tenjin envia, como mostra
+        a biblioteca Android desse SDK; o referenciador de
         instalação (o link ou anúncio de onde veio a instalação, que o Google Play informa); dados
         do aparelho (modelo, fabricante, marca, versão do Android, operadora, tipo de conexão,
         tamanho da tela, idioma e fuso horário); o código de jogador (seção 2), como ID de usuário
@@ -248,12 +250,14 @@
           No Espaço Econômico Europeu, Reino Unido e Suíça, onde a lei exige consentimento, a
           mensagem do Google pede a sua escolha, e ela decide: o Analytics, com o código de
           jogador, coleta conforme essa escolha (seção 3.2); a Tenjin começa, e o Remote Config
-          busca os ajustes, só se você aceitar a análise (seções 3.6 e 3.7); e os anúncios começam
-          depois que você responde (seção 3.3).
+          busca os ajustes, só se você aceitar a análise (seções 3.6 e 3.7); e os anúncios podem
+          começar depois que você responde, conforme a sua escolha permitir (seção 3.3).
         </li>
         <li>
-          Nos outros lugares, como o Brasil, você não é perguntado: a plataforma do Google responde
-          que o consentimento não é exigido, e o jogo liga tudo o que está acima.
+          Nos outros lugares, como o Brasil, você não é perguntado: quando a plataforma do Google
+          responde que o consentimento não é exigido, o jogo liga tudo o que está acima. Até a
+          primeira resposta (por exemplo, se você abre o jogo pela primeira vez sem internet, ou se
+          a plataforma falha), tudo isso fica desligado.
         </li>
       </ul>
       <p>

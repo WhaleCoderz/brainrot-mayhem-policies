@@ -187,7 +187,8 @@
         networks where we promote the game. Tenjin receives: the IP address and the country; the
         install and the game sessions; the Android advertising ID and the setting that limits ad
         tracking; the app set ID; an install identifier that Tenjin's SDK generates at random; the
-        install referrer (the link or ad the install came from, as Google Play reports it); device
+        Firebase app instance ID (the Analytics identifier in section 3.2), which Tenjin's SDK sends,
+        as its Android library shows; the install referrer (the link or ad the install came from, as Google Play reports it); device
         data (model, manufacturer, brand, Android version, carrier, connection type, screen size,
         language and time zone); the player code (section 2), as the customer user ID; an event
         when you reach levels 5, 10, 15 and so on in a run, end your first run, beat your first
@@ -239,11 +240,13 @@
           consent, Google's message asks for your choice, and your choice decides: Analytics, with
           the player code, collects according to it (section 3.2); Tenjin starts, and Remote Config
           fetches its settings, only if you agree to analytics (sections 3.6 and 3.7); and the ads
-          start once you have answered (section 3.3).
+          can start once you have answered, as your choice allows (section 3.3).
         </li>
         <li>
-          Everywhere else, such as in Brazil, you are not asked: Google's platform answers that no
-          consent is required, and the game turns all of the above on.
+          Everywhere else, such as in Brazil, you are not asked: once Google's platform answers that no
+          consent is required, the game turns all of the above on. Until it first answers (for
+          example, the first time you open the game without an internet connection, or if the
+          platform fails), all of it stays off.
         </li>
       </ul>
       <p>
