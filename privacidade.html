@@ -94,6 +94,13 @@
         Crashlytics, o identificador de instalação do Firebase e o contexto do jogo no momento
         (tela aberta, mapa e minuto da partida). Usamos isso só para encontrar e corrigir erros.
       </p>
+      <p>
+        Além dos relatórios, toda vez que o jogo roda, o Firebase registra o identificador de
+        instalação do Firebase e, para as métricas de falhas e de desempenho, dados do app e do
+        aparelho (nome do pacote, versões do Android e do SDK, tipo de conexão, fabricante e modelo
+        do aparelho) e o momento em que o jogo volta para a frente da tela. Isso acontece em todos
+        os países e não depende da escolha de consentimento da seção 3.8.
+      </p>
 
       <h3>3.2 Google Analytics para Firebase (estatísticas de uso)</h3>
       <p>
@@ -204,12 +211,12 @@
         país, dados do aparelho e o código de jogador.
       </p>
       <p>
-        A Tenjin só começa depois que a plataforma de mensagens do Google (UMP) responde, e só se a
-        sua resposta permitir análise: no Espaço Econômico Europeu, Reino Unido e Suíça, só com o
-        seu consentimento; nos países em que a mensagem do Google não pergunta, como o Brasil,
-        assim que ela responde. Se você retirar esse consentimento em CONFIGURAÇÕES &gt;
-        Privacidade, o jogo manda a Tenjin parar, e o SDK da Tenjin deixa de enviar pedidos (seção
-        3.8).
+        A Tenjin só começa depois que a plataforma de mensagens do Google (UMP) responde (seção
+        3.8). No Espaço Econômico Europeu, Reino Unido e Suíça, onde a lei exige consentimento, ela
+        só começa se você aceitar a análise na mensagem do Google; se depois você retirar esse
+        consentimento em CONFIGURAÇÕES &gt; Privacidade, o jogo manda a Tenjin parar, e o SDK da
+        Tenjin deixa de enviar pedidos. Nos outros lugares, como o Brasil, você não é perguntado, e
+        a Tenjin começa assim que o UMP responde.
       </p>
 
       <h3>3.7 Google Firebase Remote Config (ajustes dos anúncios recompensados)</h3>
@@ -217,32 +224,37 @@
         A partir da versão seguinte à 1.2.1, o jogo usa o Firebase Remote Config, do Google, para
         ajustar os anúncios recompensados sem uma versão nova do jogo (por exemplo, quantos
         anúncios por partida podem dar uma segunda chance, ou quantas moedas um anúncio da loja
-        paga). O jogo só busca esses ajustes se a sua resposta à plataforma de mensagens do Google
-        permitir análise, a mesma condição da Tenjin (seção 3.8). Cada busca envia o ID de
-        instalação do Firebase (um identificador desta instalação do jogo, que o Firebase diz não
-        identificar de forma única uma pessoa nem um aparelho), os códigos de país e de idioma, o
+        paga). O jogo busca esses ajustes depois que a plataforma de mensagens do Google responde,
+        na mesma condição da Tenjin: no Espaço Econômico Europeu, Reino Unido e Suíça, só se você
+        aceitar a análise; nos outros lugares, sem perguntar (seção 3.8). Cada busca envia o ID de
+        instalação do Firebase (o identificador da seção 3.1, que o Firebase diz não identificar
+        de forma única uma pessoa nem um aparelho), os códigos de país e de idioma, o
         fuso horário, as versões da plataforma, do Android e do SDK, o ID do app no Firebase e o
         nome do pacote e, para escolher os valores, as propriedades de usuário e a data da primeira
-        abertura do Analytics. Se a sua resposta não permitir análise, o jogo não busca nada e usa
-        os valores que já vêm nele.
+        abertura do Analytics. Onde você é perguntado e não aceita, o jogo não busca nada e usa os
+        valores que já vêm nele.
       </p>
 
       <h3>3.8 O consentimento e o que começa depois dele</h3>
       <p>
-        Quando o jogo abre, ele inicia o Crashlytics (seção 3.1) e o Play Games (seção 3.4). Depois,
-        pergunta à plataforma de mensagens do Google (UMP) qual é o seu consentimento. No Espaço
-        Econômico Europeu, Reino Unido e Suíça, a mensagem do Google pede a sua escolha; nos outros
-        lugares, como o Brasil, o UMP responde sem perguntar. Até o UMP responder, o Analytics não
-        coleta nada, a Tenjin não começa, o Remote Config não busca nada e nenhum anúncio é pedido.
-        Depois da resposta, a partir da versão seguinte à 1.2.1:
+        Quando o jogo abre, em todos os países, ele inicia o Crashlytics, o identificador de
+        instalação do Firebase (seção 3.1) e o Play Games (seção 3.4). Depois, pergunta à
+        plataforma de mensagens do Google (UMP) qual é o seu consentimento. Até o UMP responder, o
+        Analytics não coleta nada, a Tenjin não começa, o Remote Config não busca nada e nenhum
+        anúncio é pedido. Depois da resposta, a partir da versão seguinte à 1.2.1:
       </p>
       <ul>
-        <li>o Analytics coleta conforme a sua resposta (seção 3.2);</li>
         <li>
-          a Tenjin começa, e o Remote Config busca os ajustes, só se a sua resposta permitir
-          análise (seções 3.6 e 3.7);
+          No Espaço Econômico Europeu, Reino Unido e Suíça, onde a lei exige consentimento, a
+          mensagem do Google pede a sua escolha, e ela decide: o Analytics, com o código de
+          jogador, coleta conforme essa escolha (seção 3.2); a Tenjin começa, e o Remote Config
+          busca os ajustes, só se você aceitar a análise (seções 3.6 e 3.7); e os anúncios começam
+          depois que você responde (seção 3.3).
         </li>
-        <li>os anúncios começam quando a sua resposta permite pedir anúncios (seção 3.3).</li>
+        <li>
+          Nos outros lugares, como o Brasil, você não é perguntado: a plataforma do Google responde
+          que o consentimento não é exigido, e o jogo liga tudo o que está acima.
+        </li>
       </ul>
       <p>
         Você pode rever sua escolha a qualquer momento em CONFIGURAÇÕES &gt; Privacidade, dentro do
@@ -474,8 +486,8 @@
           ninguém, continuam.
         </li>
         <li>
-          O ID de instalação do Firebase que o Remote Config envia: o Firebase o guarda até nós o
-          apagarmos pelo Firebase; depois disso, o Firebase o remove em até 180 dias.
+          O ID de instalação do Firebase: o Firebase o guarda até nós o apagarmos pelo Firebase;
+          depois disso, o Firebase o remove em até 180 dias.
         </li>
         <li>Dados do AdMob: pelos prazos definidos pelo Google na política dele.</li>
         <li>

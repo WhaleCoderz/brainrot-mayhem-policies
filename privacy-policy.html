@@ -93,6 +93,13 @@
         Firebase installation identifier and the game context at that moment (open screen, map and
         minute of the run). We use this only to find and fix bugs.
       </p>
+      <p>
+        Besides the reports, every time the game runs, Firebase registers the Firebase installation
+        identifier and, for crash and performance metrics, app and device data (package name,
+        Android and SDK versions, connection type, device manufacturer and model) and the moment
+        the game comes to the foreground. This happens in every country and does not depend on the
+        consent choice in section 3.8.
+      </p>
 
       <h3>3.2 Google Analytics for Firebase (usage statistics)</h3>
       <p>
@@ -196,11 +203,12 @@
         install identifier, the IP address, the country, device data and the player code.
       </p>
       <p>
-        Tenjin only starts after Google's messaging platform (UMP) answers, and only if your answer
-        allows analytics: in the European Economic Area, the United Kingdom and Switzerland, only
-        with your consent; in countries where Google's message does not ask, such as Brazil, once
-        it answers. If you withdraw that consent in SETTINGS &gt; Privacy, the game tells Tenjin to
-        stop, and Tenjin's SDK then sends no more requests (section 3.8).
+        Tenjin only starts after Google's messaging platform (UMP) answers (section 3.8). In the
+        European Economic Area, the United Kingdom and Switzerland, where the law requires consent,
+        it starts only if you agree to analytics in Google's message; if you later withdraw that
+        consent in SETTINGS &gt; Privacy, the game tells Tenjin to stop, and Tenjin's SDK then sends
+        no more requests. Everywhere else, such as in Brazil, you are not asked, and Tenjin starts
+        once UMP answers.
       </p>
 
       <h3>3.7 Google Firebase Remote Config (rewarded ad settings)</h3>
@@ -208,31 +216,35 @@
         From the version after 1.2.1, the game uses Firebase Remote Config, by Google, to adjust the
         rewarded ad settings without a new version of the game (for example, how many ads per run
         can give you a second chance, or how many coins an ad in the store pays). The game fetches
-        these settings only if your answer to Google's messaging platform allows analytics, the
-        same condition as Tenjin (section 3.8). Each fetch sends the Firebase installation ID (an
-        identifier of this installation of the game, which Firebase says does not uniquely identify
-        a person or a device), the country and language codes, the time zone, the platform, Android
+        these settings after Google's messaging platform answers, under the same condition as
+        Tenjin: in the European Economic Area, the United Kingdom and Switzerland, only if you
+        agree to analytics; everywhere else, without asking (section 3.8). Each fetch sends the
+        Firebase installation ID (the identifier in section 3.1, which Firebase says does not
+        uniquely identify a person or a device), the country and language codes, the time zone, the platform, Android
         and SDK versions, the app's Firebase ID and package name and, to choose the values, the
-        Analytics user properties and first open date. If your answer does not allow analytics, the
+        Analytics user properties and first open date. Where you are asked and do not agree, the
         game fetches nothing and uses the values built into it.
       </p>
 
       <h3>3.8 Consent and what starts after it</h3>
       <p>
-        When the game opens, it starts Crashlytics (section 3.1) and Play Games (section 3.4). Then
-        it asks Google's User Messaging Platform (UMP) for your consent status. In the European
-        Economic Area, the United Kingdom and Switzerland, Google's message asks for your choice;
-        elsewhere, such as in Brazil, UMP answers without asking. Until UMP answers, Analytics
-        collects nothing, Tenjin does not start, Remote Config fetches nothing and no ad is
-        requested. After the answer, from the version after 1.2.1:
+        When the game opens, in every country, it starts Crashlytics, the Firebase installation
+        identifier (section 3.1) and Play Games (section 3.4). Then it asks Google's User Messaging
+        Platform (UMP) for your consent status. Until UMP answers, Analytics collects nothing,
+        Tenjin does not start, Remote Config fetches nothing and no ad is requested. After the answer, from the version after 1.2.1:
       </p>
       <ul>
-        <li>Analytics collects according to your answer (section 3.2);</li>
         <li>
-          Tenjin starts, and Remote Config fetches its settings, only if your answer allows
-          analytics (sections 3.6 and 3.7);
+          In the European Economic Area, the United Kingdom and Switzerland, where the law requires
+          consent, Google's message asks for your choice, and your choice decides: Analytics, with
+          the player code, collects according to it (section 3.2); Tenjin starts, and Remote Config
+          fetches its settings, only if you agree to analytics (sections 3.6 and 3.7); and the ads
+          start once you have answered (section 3.3).
         </li>
-        <li>the ads start once your answer allows ads to be requested (section 3.3).</li>
+        <li>
+          Everywhere else, such as in Brazil, you are not asked: Google's platform answers that no
+          consent is required, and the game turns all of the above on.
+        </li>
       </ul>
       <p>
         You can review your choice at any time in SETTINGS &gt; Privacy inside the game, where the
@@ -450,8 +462,8 @@
           deleted automatically. Aggregated reports, which identify no one, remain.
         </li>
         <li>
-          The Firebase installation ID that Remote Config sends: Firebase keeps it until we delete
-          it through Firebase; after that, Firebase removes it within 180 days.
+          The Firebase installation ID: Firebase keeps it until we delete it through Firebase;
+          after that, Firebase removes it within 180 days.
         </li>
         <li>AdMob data: for the periods Google sets in its own policy.</li>
         <li>
