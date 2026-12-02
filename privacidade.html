@@ -10,7 +10,7 @@
     <main>
       <p class="lang"><a href="./privacy-policy.html" hreflang="en">English</a></p>
       <h1>Política de Privacidade do Brainrot Mayhem</h1>
-      <p class="meta">Última atualização: 24 de novembro de 2026</p>
+      <p class="meta">Última atualização: 2 de dezembro de 2026</p>
 
       <p>
         Esta política explica quais dados o jogo <strong>Brainrot Mayhem</strong> para Android
@@ -19,6 +19,11 @@
         (LGPD, Lei 13.709/2018), o Regulamento Geral de Proteção de Dados europeu (GDPR), a lei
         americana de proteção de crianças on-line (COPPA) e as políticas do Google Play.
       </p>
+      <p>
+        Esta política descreve o jogo a partir da versão seguinte à 1.2.1. Até todos os jogadores
+        atualizarem, alguns celulares ainda rodam a versão 1.2.1 ou uma anterior, que usavam outros
+        parceiros: as seções 3.9 e 3.10 falam deles e dizem a que versões se aplicam.
+      </p>
 
       <div class="note">
         <strong>Resumo.</strong> O jogo não tem cadastro, não pede seu nome, e-mail ou telefone e não
@@ -26,10 +31,11 @@
         progresso fica salvo no próprio aparelho. Para corrigir erros, entender como o jogo é jogado e
         exibir anúncios recompensados que você escolhe assistir, o jogo usa serviços do Google, que
         recebem dados técnicos do aparelho e identificadores. Os anúncios recompensados chegam pela
-        Appodeal, um serviço de mediação de anúncios que chama várias redes de anúncios, e elas
-        também recebem dados técnicos do aparelho e identificadores (seção 3.7). Para saber de qual
-        anúncio veio cada instalação, a versão do Google Play usa também o AppsFlyer. Não vendemos
-        dados.
+        mediação do Google AdMob (seção 3.3). Para saber de qual anúncio veio cada instalação, a
+        versão do Google Play usa também a Tenjin (seção 3.6). O jogo cria um código aleatório de
+        jogador, que nunca é o seu nome, e o envia ao Google Analytics e à Tenjin (seção 2). As
+        versões 1.2.1 e anteriores usavam também o AppsFlyer e a mediação de anúncios da Appodeal,
+        com as redes de anúncios dela (seções 3.9 e 3.10). Não vendemos dados.
       </div>
 
       <h2>1. Quem é o responsável</h2>
@@ -41,13 +47,26 @@
         comunicação com o titular e faz as vezes de encarregado (art. 41 da LGPD).
       </p>
 
-      <h2>2. Dados que ficam só no seu aparelho</h2>
+      <h2>2. Dados no seu aparelho</h2>
       <p>
         O perfil do jogo é salvo num arquivo no armazenamento interno do app e não é enviado a nós.
-        Ele contém um apelido gerado automaticamente pelo jogo (por exemplo, "Cozinheiro 1234"),
+        Ele contém um apelido (o seu nome do Play Games, se você entrar no Play Games, ou então um
+        gerado pelo jogo, por exemplo "Cozinheiro 1234"), o código de jogador descrito abaixo,
         moedas e Cannoli (moedas do jogo, sem valor em dinheiro), personagens, melhorias, conquistas,
         missões, recordes e as configurações (volume da música e dos efeitos, controle, tremor de
         tela, números de dano). Desinstalar o jogo apaga esse arquivo.
+      </p>
+      <p>
+        <strong>O código de jogador.</strong> A partir da versão seguinte à 1.2.1, o perfil guarda
+        também um código de jogador: um código aleatório (um UUID versão 4) que o jogo cria no seu
+        aparelho e salva no perfil. Ele não é o seu nome, não é feito a partir de nenhum dado seu e
+        não aparece na tela. O jogo o envia ao Google Analytics como ID de usuário (seção 3.2) e à
+        Tenjin como ID de usuário do cliente (seção 3.6), para que os dados do mesmo jogador sejam
+        contados juntos. Ele vai também com o seu perfil para o Play Games (seção 3.4): se você
+        recuperar o progresso em outro celular, o código da cópia recuperada substitui o do
+        celular, e você é o mesmo jogador nos dois. Se você reinstalar o jogo sem o Play Games, ele
+        cria um código novo. O jogo nunca envia o seu apelido ao Analytics, ao Crashlytics, à
+        Tenjin nem aos anúncios.
       </p>
       <p>
         Se o Backup do Android estiver ligado no seu aparelho, o Android pode copiar esse arquivo
@@ -57,14 +76,14 @@
 
       <h2>3. Dados tratados por serviços de terceiros</h2>
       <p>
-        Os serviços de 3.1 a 3.5 são do Google, o de 3.6 é do AppsFlyer e o de 3.7 é da Appodeal,
-        que traz outras redes de anúncios. Eles recebem os dados diretamente do aparelho. Os do
-        Google os tratam também conforme a
+        Os serviços de 3.1 a 3.5 e o de 3.7 são do Google, e o de 3.6 é da Tenjin. Eles recebem os
+        dados diretamente do aparelho. Os do Google os tratam também conforme a
         <a href="https://policies.google.com/privacy?hl=pt-BR">Política de Privacidade do Google</a>
         e
         <a href="https://policies.google.com/technologies/partner-sites?hl=pt-BR"
           >Como o Google usa dados de apps parceiros</a
-        >.
+        >. A seção 3.8 diz o que começa depois da sua escolha de consentimento. As seções 3.9 e
+        3.10 tratam de serviços que só as versões 1.2.1 e anteriores usam.
       </p>
 
       <h3>3.1 Google Firebase Crashlytics (relatórios de erro)</h3>
@@ -81,13 +100,22 @@
         O jogo registra eventos de jogo: início e fim de partida, mapa, personagem e modos
         escolhidos, resultado, duração, nível, abates, moedas, Cannoli ganhos e gastos, melhorias
         compradas com moedas do jogo, itens da build, fusões, segunda chance, conquistas, uso da
-        Macchinetta, anúncios recompensados assistidos e o desempenho (quadros por segundo e
-        travadas). O Analytics também coleta, sozinho: um identificador de instância do app, o
-        modelo do aparelho, versão do Android e do jogo, idioma, país e
-        região aproximados (derivados do endereço IP, que o Analytics mascara), data da primeira
-        abertura, sessões, telas vistas e tempo de uso. Usamos isso para balancear a dificuldade,
-        melhorar o desempenho e saber se o jogo está agradando. Não usamos esses dados para
-        identificar você.
+        Macchinetta, o idioma do jogo, o número da partida, marcos (chegar aos níveis 5, 10, 15 e
+        assim por diante numa partida, a primeira partida terminada, o primeiro chefe derrotado e a
+        primeira vitória), os anúncios recompensados oferecidos, mostrados e assistidos e o
+        desempenho (quadros por segundo e travadas). De cada anúncio mostrado, registra também a
+        rede de anúncios, o valor que o anunciante pagou por ele (você não paga nada), a unidade do
+        anúncio e o lugar do jogo onde ele apareceu. O Analytics também coleta, sozinho: um
+        identificador de instância do app, o modelo do aparelho, versão do Android e do jogo,
+        idioma, país e região aproximados (derivados do endereço IP, que o Analytics mascara), data
+        da primeira abertura, sessões, telas vistas e tempo de uso. Usamos isso para balancear a
+        dificuldade, melhorar o desempenho e saber se o jogo está agradando. Não usamos esses dados
+        para identificar você.
+      </p>
+      <p>
+        A partir da versão seguinte à 1.2.1, o jogo passa também ao Analytics o seu código de
+        jogador (seção 2) como ID de usuário, nunca o seu nome, e o Analytics liga a esse código os
+        eventos que vêm depois.
       </p>
       <p>
         O Analytics também coleta o ID de publicidade do Android e está vinculado à nossa conta do
@@ -97,24 +125,32 @@
         (seção 3.3).
       </p>
 
-      <h3>3.3 Google AdMob e Google User Messaging Platform (anúncios)</h3>
+      <h3>3.3 Mediação do Google AdMob e Google User Messaging Platform (anúncios)</h3>
       <p>
         O jogo só mostra anúncios <strong>recompensados</strong>, e só quando você toca num botão
         para assistir (por exemplo, para ganhar uma segunda chance). Não há banner nem anúncio que
-        aparece sozinho. O AdMob coleta: o ID de publicidade do Android, o app set ID e, quando
-        houver, identificadores ligados às contas conectadas no aparelho; o endereço IP, que dá
-        uma ideia da região; as interações (abertura do jogo, toques, vídeos vistos) e dados de
-        desempenho (tempo de abertura, travamentos, uso de energia). O Google usa esses dados para
-        mostrar e medir anúncios, para estatísticas e para prevenir fraude, e pode usá-los para
-        anúncios personalizados quando a lei permite. O AdMob é uma das redes de anúncios que a
-        Appodeal chama (seção 3.7).
+        aparece sozinho. A partir da versão seguinte à 1.2.1, esses anúncios chegam pela mediação
+        do Google AdMob, com o SDK de anúncios para dispositivos móveis do Google (GMA Next-Gen).
+        Hoje o AdMob é a única rede de anúncios nela; se outra rede entrar, esta política vai
+        citá-la.
+      </p>
+      <p>
+        Segundo a divulgação do Google para esse SDK, ele coleta e compartilha, para publicidade,
+        análise e prevenção de fraude: o endereço IP, que pode ser usado para estimar a localização
+        geral do aparelho; as interações (abertura do jogo, toques, vídeos vistos); dados de
+        desempenho do app e do SDK (registros de falhas, tempo de abertura, taxa de travamento e uso
+        de energia); e o ID de publicidade do Android, o app set ID e, quando houver, outros
+        identificadores ligados às contas conectadas no aparelho. O SDK só usa a localização do
+        Android se o app tiver a permissão de localização, que o jogo não pede. O Google pode usar
+        esses dados também para anúncios personalizados quando a lei permite. Nas versões 1.2.0 e
+        1.2.1, os anúncios vinham pela Appodeal (seção 3.10); as versões anteriores à 1.2.0 usavam
+        o AdMob direto, pelo mesmo SDK.
       </p>
       <ul>
         <li>
           No Espaço Econômico Europeu, Reino Unido e Suíça, o jogo pede seu consentimento antes,
-          pela plataforma de mensagens do Google (UMP). O gerenciador de consentimento da Appodeal
-          usa a mesma resposta (seção 3.7). Você pode mudar sua escolha a qualquer momento em
-          CONFIGURAÇÕES &gt; Privacidade, dentro do jogo.
+          pela plataforma de mensagens do Google (UMP), como explica a seção 3.8. Você pode mudar
+          sua escolha a qualquer momento em CONFIGURAÇÕES &gt; Privacidade, dentro do jogo.
         </li>
         <li>
           Em qualquer país, você pode apagar ou redefinir o ID de publicidade em Configurações do
@@ -124,14 +160,15 @@
 
       <h3>3.4 Google Play Games Services (salvamento na nuvem)</h3>
       <p>
-        Se você entrar no Play Games, o jogo guarda uma cópia do seu perfil (seção 2) nos Jogos
-        salvos do Google Play, para você recuperar o progresso ao trocar de celular ou jogar em mais
-        de um aparelho. O jogo pode receber do Google o seu ID e o seu nome de jogador do Play
-        Games: eles ficam no aparelho, e o jogo não os envia a nós nem a terceiros. O jogo não
-        recebe seu e-mail. O próprio Play Games coleta dados de uso e de diagnóstico para melhorar
-        o serviço, conforme a política do Google. Você pode jogar sem entrar no Play Games, e pode
-        apagar os dados salvos do jogo nas configurações do app Play Games ou na sua Conta
-        Google.
+        Se você entrar no Play Games, o jogo guarda uma cópia do seu perfil (seção 2), com o seu
+        apelido e o código de jogador, nos Jogos salvos do Google Play, para você recuperar o
+        progresso ao trocar de celular ou jogar em mais de um aparelho. As conquistas que você
+        completar também vão para o seu perfil do Play Games. O jogo pode receber do Google o seu ID
+        e o seu nome de jogador do Play Games: ele mostra o nome na tela de título e o guarda no
+        perfil, e não envia o nome nem o ID a nós nem a outros terceiros. O jogo não recebe seu
+        e-mail. O próprio Play Games coleta dados de uso e de diagnóstico para melhorar o serviço,
+        conforme a política do Google. Você pode jogar sem entrar no Play Games, e pode apagar os
+        dados salvos do jogo nas configurações do app Play Games ou na sua Conta Google.
       </p>
 
       <h3>3.5 Compras</h3>
@@ -141,10 +178,87 @@
         atualizada antes.
       </p>
 
-      <h3>3.6 AppsFlyer (de qual anúncio veio a instalação)</h3>
+      <h3>3.6 Tenjin (de qual anúncio veio a instalação)</h3>
       <p>
-        A versão do jogo baixada do Google Play usa o AppsFlyer, da AppsFlyer Ltd. (Israel), para
-        saber se a instalação veio de um anúncio nosso e de qual, e para medir as campanhas nas
+        A partir da versão seguinte à 1.2.1, o jogo baixado do Google Play usa a Tenjin, da
+        Tenjin, Inc., que trata os dados nos Estados Unidos, para saber se a instalação veio de um
+        anúncio nosso e de qual, e para medir as campanhas nas redes de anúncios em que divulgamos o
+        jogo. A Tenjin recebe: o endereço IP e o país; a instalação e as sessões de jogo; o ID de
+        publicidade do Android e o ajuste que limita o rastreamento de anúncios; o app set ID; um
+        identificador de instalação que o SDK da Tenjin gera ao acaso; o referenciador de
+        instalação (o link ou anúncio de onde veio a instalação, que o Google Play informa); dados
+        do aparelho (modelo, fabricante, marca, versão do Android, operadora, tipo de conexão,
+        tamanho da tela, idioma e fuso horário); o código de jogador (seção 2), como ID de usuário
+        do cliente; um evento quando você chega aos níveis 5, 10, 15 e assim por diante numa
+        partida, termina a primeira partida, derrota o primeiro chefe e vence pela primeira vez; e,
+        de cada anúncio que você assiste, a rede de anúncios, o valor que o anunciante pagou (você
+        não paga nada), a moeda, a unidade do anúncio e a precisão desse valor. O jogo não envia à
+        Tenjin seu apelido, e-mail nem telefone.
+      </p>
+      <p>
+        A Tenjin trata esses dados como operadora e prestadora de serviço, por nossa conta,
+        conforme a <a href="https://tenjin.com/privacy/">política de privacidade dela</a>. Quando
+        ligamos uma rede de anúncios à Tenjin, a Tenjin envia a essa rede, em tempo real, eventos
+        como instalações, receita de anúncios e os eventos acima. Essas mensagens podem levar o ID
+        de publicidade, o app set ID, o identificador de instalação da Tenjin, o endereço IP, o
+        país, dados do aparelho e o código de jogador.
+      </p>
+      <p>
+        A Tenjin só começa depois que a plataforma de mensagens do Google (UMP) responde, e só se a
+        sua resposta permitir análise: no Espaço Econômico Europeu, Reino Unido e Suíça, só com o
+        seu consentimento; nos países em que a mensagem do Google não pergunta, como o Brasil,
+        assim que ela responde. Se você retirar esse consentimento em CONFIGURAÇÕES &gt;
+        Privacidade, o jogo manda a Tenjin parar, e o SDK da Tenjin deixa de enviar pedidos (seção
+        3.8).
+      </p>
+
+      <h3>3.7 Google Firebase Remote Config (ajustes dos anúncios recompensados)</h3>
+      <p>
+        A partir da versão seguinte à 1.2.1, o jogo usa o Firebase Remote Config, do Google, para
+        ajustar os anúncios recompensados sem uma versão nova do jogo (por exemplo, quantos
+        anúncios por partida podem dar uma segunda chance, ou quantas moedas um anúncio da loja
+        paga). O jogo só busca esses ajustes se a sua resposta à plataforma de mensagens do Google
+        permitir análise, a mesma condição da Tenjin (seção 3.8). Cada busca envia o ID de
+        instalação do Firebase (um identificador desta instalação do jogo, que o Firebase diz não
+        identificar de forma única uma pessoa nem um aparelho), os códigos de país e de idioma, o
+        fuso horário, as versões da plataforma, do Android e do SDK, o ID do app no Firebase e o
+        nome do pacote e, para escolher os valores, as propriedades de usuário e a data da primeira
+        abertura do Analytics. Se a sua resposta não permitir análise, o jogo não busca nada e usa
+        os valores que já vêm nele.
+      </p>
+
+      <h3>3.8 O consentimento e o que começa depois dele</h3>
+      <p>
+        Quando o jogo abre, ele inicia o Crashlytics (seção 3.1) e o Play Games (seção 3.4). Depois,
+        pergunta à plataforma de mensagens do Google (UMP) qual é o seu consentimento. No Espaço
+        Econômico Europeu, Reino Unido e Suíça, a mensagem do Google pede a sua escolha; nos outros
+        lugares, como o Brasil, o UMP responde sem perguntar. Até o UMP responder, o Analytics não
+        coleta nada, a Tenjin não começa, o Remote Config não busca nada e nenhum anúncio é pedido.
+        Depois da resposta, a partir da versão seguinte à 1.2.1:
+      </p>
+      <ul>
+        <li>o Analytics coleta conforme a sua resposta (seção 3.2);</li>
+        <li>
+          a Tenjin começa, e o Remote Config busca os ajustes, só se a sua resposta permitir
+          análise (seções 3.6 e 3.7);
+        </li>
+        <li>os anúncios começam quando a sua resposta permite pedir anúncios (seção 3.3).</li>
+      </ul>
+      <p>
+        Você pode rever sua escolha a qualquer momento em CONFIGURAÇÕES &gt; Privacidade, dentro do
+        jogo, onde a linha aparece nos países a que a mensagem do Google se aplica. Em qualquer
+        país, você pode redefinir o ID de publicidade no Android (seção 3.3).
+      </p>
+
+      <h3>3.9 AppsFlyer (só nas versões 1.1.0 a 1.2.1)</h3>
+      <p>
+        <strong>Esta seção vale só para as versões 1.1.0 a 1.2.1.</strong> A partir da versão
+        seguinte à 1.2.1, o jogo não usa mais o AppsFlyer: a Tenjin ficou no lugar dele (seção
+        3.6).
+      </p>
+      <p>
+        Nessas versões, o jogo baixado do Google Play usa o AppsFlyer, da AppsFlyer Ltd. (Israel),
+        para saber se a instalação veio de um anúncio nosso e de qual, e para medir as campanhas nas
         redes de anúncios em que divulgamos o jogo. O AppsFlyer recebe: um identificador de
         instalação do AppsFlyer, o ID de publicidade do Android, o referenciador de instalação (o
         link ou anúncio de onde veio a instalação, que o Google Play informa e, quando houver, a
@@ -164,17 +278,23 @@
         com o seu consentimento, e você pode retirá-lo em CONFIGURAÇÕES &gt; Privacidade.
       </p>
       <p>
-        Depois do mesmo consentimento, o AppsFlyer recebe também, de cada anúncio que você assiste,
-        a rede de anúncios, o valor ganho (em dólares americanos), a unidade e o tipo do anúncio e
-        o lugar do jogo onde ele apareceu. O jogo pega esses dados do relatório de receita de
-        anúncios da Appodeal.
+        Nas versões 1.2.0 e 1.2.1, depois do mesmo consentimento, o AppsFlyer recebe também, de cada
+        anúncio que você assiste, a rede de anúncios, o valor ganho (em dólares americanos), a
+        unidade e o tipo do anúncio e o lugar do jogo onde ele apareceu. O jogo pega esses dados do
+        relatório de receita de anúncios da Appodeal.
       </p>
 
-      <h3>3.7 Appodeal e as redes de anúncios (mediação de anúncios)</h3>
+      <h3>3.10 Appodeal e as redes de anúncios (só nas versões 1.2.0 e 1.2.1)</h3>
       <p>
-        Os anúncios recompensados são pedidos pela Appodeal, o serviço de mediação de anúncios da
-        Appodeal, Inc. (empresa constituída em Delaware, nos Estados Unidos): ela pede um anúncio a
-        várias redes de anúncios e mostra o escolhido. A Appodeal trata os dados conforme a
+        <strong>Esta seção vale só para as versões 1.2.0 e 1.2.1.</strong> A partir da versão
+        seguinte à 1.2.1, o jogo não usa mais a Appodeal nem as redes abaixo: os anúncios chegam
+        pela mediação do Google AdMob (seção 3.3).
+      </p>
+      <p>
+        Nessas versões, os anúncios recompensados são pedidos pela Appodeal, o serviço de mediação
+        de anúncios da Appodeal, Inc. (empresa constituída em Delaware, nos Estados Unidos): ela
+        pede um anúncio a várias redes de anúncios e mostra o escolhido. A Appodeal trata os dados
+        conforme a
         <a href="https://appodeal.com/privacy-policy/">política de privacidade dela</a> e publica
         uma
         <a href="https://www.appodeal.com/home/partners-privacy-policies/"
@@ -194,9 +314,9 @@
       </p>
       <p>
         <strong>As redes de anúncios.</strong> A Appodeal chama as redes listadas abaixo (além do
-        Google AdMob, da seção 3.3) e roda dentro dela outras três mediações (AppLovin MAX, Bidon e
-        LevelPlay), que chamam redes próprias. Cada link leva à página em que a rede descreve os
-        dados que coleta:
+        Google AdMob, descrito na seção 3.3) e roda dentro dela outras três mediações (AppLovin
+        MAX, Bidon e LevelPlay), que chamam redes próprias. Cada link leva à página em que a rede
+        descreve os dados que coleta:
       </p>
       <p>
         <a href="https://developers.bidmachine.io/sdk/3.x/general/android/app-privacy-details-on-the-google-play">BidMachine</a>,
@@ -266,7 +386,7 @@
         <tbody>
           <tr>
             <td>Fazer o jogo funcionar e guardar o progresso</td>
-            <td>Perfil no aparelho; Play Games, se você entrar</td>
+            <td>Perfil no aparelho, com o código de jogador; Play Games, se você entrar</td>
             <td>Execução do serviço que você pediu (art. 7º, V / art. 6(1)(b))</td>
           </tr>
           <tr>
@@ -276,14 +396,21 @@
           </tr>
           <tr>
             <td>Estatísticas para balancear e melhorar o jogo</td>
-            <td>Analytics</td>
+            <td>Analytics, com o código de jogador</td>
+            <td>
+              Legítimo interesse; no EEE, Reino Unido e Suíça, consentimento (art. 6(1)(a))
+            </td>
+          </tr>
+          <tr>
+            <td>Ajustar os anúncios recompensados sem uma versão nova</td>
+            <td>Remote Config, com o ID de instalação do Firebase</td>
             <td>
               Legítimo interesse; no EEE, Reino Unido e Suíça, consentimento (art. 6(1)(a))
             </td>
           </tr>
           <tr>
             <td>Anúncios recompensados e prevenção de fraude nos anúncios</td>
-            <td>AdMob; Appodeal e as redes de anúncios dela</td>
+            <td>Mediação do AdMob; nas versões 1.2.0 e 1.2.1, Appodeal e as redes de anúncios dela</td>
             <td>
               Legítimo interesse para anúncios não personalizados; consentimento onde a lei exige,
               e para anúncios personalizados no EEE, Reino Unido e Suíça
@@ -291,7 +418,10 @@
           </tr>
           <tr>
             <td>Medir de qual anúncio veio a instalação e avaliar as campanhas do jogo</td>
-            <td>AppsFlyer; Analytics com o ID de publicidade, vinculado ao Google Ads</td>
+            <td>
+              Tenjin, com o código de jogador; nas versões 1.1.0 a 1.2.1, AppsFlyer; Analytics com
+              o ID de publicidade, vinculado ao Google Ads
+            </td>
             <td>
               Legítimo interesse; no EEE, Reino Unido e Suíça, consentimento (art. 6(1)(a))
             </td>
@@ -323,28 +453,48 @@
       <p>
         Os serviços do Google podem tratar dados em servidores fora do Brasil, inclusive nos Estados
         Unidos. Essas transferências seguem as garantias adotadas pelo Google, como cláusulas
-        contratuais padrão (art. 33 da LGPD e art. 46 do GDPR). O AppsFlyer também pode tratar
-        dados fora do Brasil, inclusive nos Estados Unidos, com cláusulas contratuais padrão. A
-        Appodeal e as redes de anúncios da seção 3.7 também podem tratar dados fora do Brasil,
-        inclusive nos Estados Unidos: as políticas delas descrevem onde e com quais garantias.
+        contratuais padrão (art. 33 da LGPD e art. 46 do GDPR). A Tenjin trata os dados nos Estados
+        Unidos, em servidores da Amazon Web Services. Nas versões anteriores (seções 3.9 e 3.10), o
+        AppsFlyer também pode tratar dados fora do Brasil, inclusive nos Estados Unidos, com
+        cláusulas contratuais padrão, e a Appodeal e as redes de anúncios da seção 3.10 também
+        podem tratar dados fora do Brasil, inclusive nos Estados Unidos: as políticas delas
+        descrevem onde e com quais garantias.
       </p>
 
       <h2>7. Por quanto tempo guardamos</h2>
       <ul>
-        <li>Perfil no aparelho: até você desinstalar o jogo ou apagar os dados do app.</li>
+        <li>
+          Perfil no aparelho, com o código de jogador: até você desinstalar o jogo ou apagar os
+          dados do app.
+        </li>
         <li>Relatórios de erro do Crashlytics: 90 dias, depois começam a ser apagados.</li>
         <li>
-          Dados do Analytics ligados ao identificador do aparelho: 14 meses, depois são apagados
-          automaticamente. Os relatórios agregados, que não identificam ninguém, continuam.
+          Dados do Analytics ligados ao identificador do aparelho ou ao código de jogador: 14 meses,
+          depois são apagados automaticamente. Os relatórios agregados, que não identificam
+          ninguém, continuam.
+        </li>
+        <li>
+          O ID de instalação do Firebase que o Remote Config envia: o Firebase o guarda até nós o
+          apagarmos pelo Firebase; depois disso, o Firebase o remove em até 180 dias.
         </li>
         <li>Dados do AdMob: pelos prazos definidos pelo Google na política dele.</li>
-        <li>Dados do AppsFlyer ligados ao aparelho: 24 meses, depois são apagados.</li>
         <li>
-          Dados da Appodeal e das redes de anúncios: pelos prazos que cada uma define na própria
-          política (algumas dizem até 2 anos, como AppLovin, Mintegral e Bigo Ads, e a MobileFuse
-          diz 90 dias).
+          Dados da Tenjin: a política da Tenjin não define um prazo. Você pode pedir que sejam
+          apagados (seção 8).
         </li>
-        <li>Jogos salvos do Play Games: até você apagá-los ou excluir sua Conta Google.</li>
+        <li>
+          Jogos salvos do Play Games, com o código de jogador, e conquistas: até você apagá-los ou
+          excluir sua Conta Google.
+        </li>
+        <li>
+          Versões 1.1.0 a 1.2.1, dados do AppsFlyer ligados ao aparelho: 24 meses, depois são
+          apagados.
+        </li>
+        <li>
+          Versões 1.2.0 e 1.2.1, dados da Appodeal e das redes de anúncios: pelos prazos que cada
+          uma define na própria política (algumas dizem até 2 anos, como AppLovin, Mintegral e Bigo
+          Ads, e a MobileFuse diz 90 dias).
+        </li>
       </ul>
 
       <h2 id="direitos">8. Seus direitos</h2>
@@ -357,11 +507,11 @@
       <ul>
         <li>Apagar o perfil do aparelho: desinstale o jogo ou limpe os dados do app no Android.</li>
         <li>
-          Anúncios, Appodeal e AppsFlyer: no EEE, Reino Unido e Suíça, CONFIGURAÇÕES &gt;
-          Privacidade no jogo; em qualquer país, o ID de publicidade no Android. Para apagar os
-          dados do AppsFlyer ou da Appodeal, escreva para nós: repassamos o pedido a eles. Muitas
-          das páginas das redes de anúncios na seção 3.7 também dizem como pedir a elas
-          diretamente.
+          Anúncios, Analytics, Tenjin e Remote Config: no EEE, Reino Unido e Suíça, CONFIGURAÇÕES
+          &gt; Privacidade no jogo; em qualquer país, o ID de publicidade no Android. Para apagar
+          os dados da Tenjin, escreva para nós: repassamos o pedido a ela. Nas versões 1.2.1 e
+          anteriores, vale o mesmo para o AppsFlyer e a Appodeal, e muitas das páginas das redes de
+          anúncios na seção 3.10 também dizem como pedir a elas diretamente.
         </li>
         <li>Play Games: apague os dados do jogo no app Play Games ou na Conta Google.</li>
         <li>
@@ -379,11 +529,20 @@
 
       <h2>9. Segurança</h2>
       <p>
-        Os dados enviados aos serviços do Google e ao AppsFlyer viajam criptografados (HTTPS).
-        Nem toda rede de anúncios diz que criptografa os dados em trânsito, então isso não vale
-        para a Appodeal e as redes dela. O perfil fica no
-        armazenamento privado do app, que outros apps não leem. Nenhum sistema é totalmente seguro,
-        mas limitamos o que coletamos ao necessário para as finalidades acima.
+        O Google diz que os dados coletados pelo SDK do AdMob
+        (<a href="https://developers.google.com/admob/android/next-gen/privacy/play-data-disclosure"
+          >fonte</a
+        >) e pelo Analytics
+        (<a href="https://support.google.com/analytics/answer/11582702">fonte</a>) viajam
+        criptografados com TLS, e os coletados pelo Firebase, inclusive o Crashlytics e o Remote
+        Config (<a href="https://firebase.google.com/docs/android/play-data-disclosure">fonte</a>),
+        e pelo Play Games (<a href="https://developer.android.com/games/pgs/data-collection"
+          >fonte</a
+        >), com HTTPS. Nas versões 1.1.0 a 1.2.1, os dados enviados ao AppsFlyer também viajam
+        criptografados (HTTPS). Nem toda rede de anúncios diz que criptografa os dados em trânsito,
+        então isso não vale para a Appodeal e as redes dela nas versões 1.2.0 e 1.2.1. O perfil fica
+        no armazenamento privado do app, que outros apps não leem. Nenhum sistema é totalmente
+        seguro, mas limitamos o que coletamos ao necessário para as finalidades acima.
       </p>
 
       <h2>10. Mudanças nesta política</h2>
