@@ -203,14 +203,15 @@
         Where measurement is allowed, as for Tenjin (section 3.8), the game also gives RevenueCat
         Tenjin's install identifier, the Android advertising ID, the IP address and the device model
         and Android version, so that RevenueCat can send your purchases to Tenjin (section 3.6). If
-        you refuse or withdraw that consent, the game removes Tenjin's identifier, the advertising
-        ID and the IP address from your record in RevenueCat, and RevenueCat no longer sends your
+        you refuse or withdraw that consent, the game asks RevenueCat to remove Tenjin's
+        identifier, the advertising ID and the IP address from your record, and RevenueCat no longer sends your
         purchases to Tenjin; the device model and Android version stay, and they identify no one.
       </p>
       <p>
         RevenueCat handles this data as a processor, on our behalf, under its
         <a href="https://www.revenuecat.com/privacy">privacy policy</a>. It starts after Google's
-        messaging platform answers, whatever your choice (section 3.8): without it the game cannot
+        messaging platform answers, whatever your choice, or when it cannot answer for lack of an
+        internet connection (section 3.8): without it the game cannot
         sell or deliver a purchase.
       </p>
 
@@ -274,7 +275,10 @@
         When the game opens, in every country, it starts Crashlytics, the Firebase installation
         identifier (section 3.1) and Play Games (section 3.4). Then it asks Google's User Messaging
         Platform (UMP) for your consent status. Until UMP answers, Analytics collects nothing,
-        Tenjin and RevenueCat do not start, Remote Config fetches nothing and no ad is requested.
+        Tenjin does not start, Remote Config fetches nothing and no ad is requested. RevenueCat
+        also waits for the answer, except when UMP cannot answer for lack of an internet
+        connection: then it starts with the player code, so you can buy once the connection is
+        back, and the identifiers for Tenjin wait for the answer (section 3.5).
         After the answer, from the version after 1.2.1, and with RevenueCat from version 1.4.0:
       </p>
       <ul>
@@ -291,7 +295,7 @@
           Everywhere else, such as in Brazil, you are not asked: once Google's platform answers that no
           consent is required, the game turns all of the above on. Until it first answers (for
           example, the first time you open the game without an internet connection, or if the
-          platform fails), all of it stays off.
+          platform fails), all of it stays off, except RevenueCat without internet (above).
         </li>
       </ul>
       <p>

@@ -209,15 +209,15 @@
         RevenueCat o identificador de instalação da Tenjin, o ID de publicidade do Android, o
         endereço IP e o modelo do aparelho e a versão do Android, para que o RevenueCat envie as
         suas compras à Tenjin (seção 3.6). Se você recusar ou retirar esse consentimento, o jogo
-        apaga do seu registro no RevenueCat o identificador da Tenjin, o ID de publicidade e o
-        endereço IP, e o RevenueCat deixa de enviar as suas compras à Tenjin; o modelo do aparelho e
+        pede ao RevenueCat que apague do seu registro o identificador da Tenjin, o ID de
+        publicidade e o endereço IP, e o RevenueCat deixa de enviar as suas compras à Tenjin; o modelo do aparelho e
         a versão do Android ficam, e não identificam ninguém.
       </p>
       <p>
         O RevenueCat trata esses dados como operador, por nossa conta, conforme a
         <a href="https://www.revenuecat.com/privacy">política de privacidade dele</a>. Ele começa
-        depois que a plataforma de mensagens do Google responde, qualquer que seja a sua escolha
-        (seção 3.8): sem ele, o jogo não consegue vender nem entregar uma compra.
+        depois que a plataforma de mensagens do Google responde, qualquer que seja a sua escolha,
+        ou quando ela não consegue responder por falta de internet (seção 3.8): sem ele, o jogo não consegue vender nem entregar uma compra.
       </p>
 
       <h3>3.6 Tenjin (de qual anúncio veio a instalação)</h3>
@@ -284,8 +284,11 @@
         Quando o jogo abre, em todos os países, ele inicia o Crashlytics, o identificador de
         instalação do Firebase (seção 3.1) e o Play Games (seção 3.4). Depois, pergunta à
         plataforma de mensagens do Google (UMP) qual é o seu consentimento. Até o UMP responder, o
-        Analytics não coleta nada, a Tenjin e o RevenueCat não começam, o Remote Config não busca
-        nada e nenhum anúncio é pedido. Depois da resposta, a partir da versão seguinte à 1.2.1, e
+        Analytics não coleta nada, a Tenjin não começa, o Remote Config não busca nada e nenhum
+        anúncio é pedido. O RevenueCat também espera a resposta, salvo quando o UMP não consegue
+        responder por falta de internet: aí ele começa com o código de jogador, para você poder
+        comprar quando a conexão voltar, e os identificadores para a Tenjin esperam a resposta
+        (seção 3.5). Depois da resposta, a partir da versão seguinte à 1.2.1, e
         com o RevenueCat a partir da versão 1.4.0:
       </p>
       <ul>
@@ -302,7 +305,7 @@
           Nos outros lugares, como o Brasil, você não é perguntado: quando a plataforma do Google
           responde que o consentimento não é exigido, o jogo liga tudo o que está acima. Até a
           primeira resposta (por exemplo, se você abre o jogo pela primeira vez sem internet, ou se
-          a plataforma falha), tudo isso fica desligado.
+          a plataforma falha), tudo isso fica desligado, menos o RevenueCat sem internet (acima).
         </li>
       </ul>
       <p>
