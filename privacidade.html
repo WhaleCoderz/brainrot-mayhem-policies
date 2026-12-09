@@ -10,7 +10,7 @@
     <main>
       <p class="lang"><a href="./privacy-policy.html" hreflang="en">English</a></p>
       <h1>Política de Privacidade do Brainrot Mayhem</h1>
-      <p class="meta">Última atualização: 2 de dezembro de 2026</p>
+      <p class="meta">Última atualização: 9 de dezembro de 2026</p>
 
       <p>
         Esta política explica quais dados o jogo <strong>Brainrot Mayhem</strong> para Android
@@ -22,7 +22,8 @@
       <p>
         Esta política descreve o jogo a partir da versão seguinte à 1.2.1. Até todos os jogadores
         atualizarem, alguns celulares ainda rodam a versão 1.2.1 ou uma anterior, que usavam outros
-        parceiros: as seções 3.9 e 3.10 falam deles e dizem a que versões se aplicam.
+        parceiros: as seções 3.9 e 3.10 falam deles e dizem a que versões se aplicam. As compras
+        começam na versão 1.4.0 (seção 3.5).
       </p>
 
       <div class="note">
@@ -32,8 +33,10 @@
         exibir anúncios recompensados que você escolhe assistir, o jogo usa serviços do Google, que
         recebem dados técnicos do aparelho e identificadores. Os anúncios recompensados chegam pela
         mediação do Google AdMob (seção 3.3). Para saber de qual anúncio veio cada instalação, a
-        versão do Google Play usa também a Tenjin (seção 3.6). O jogo cria um código aleatório de
-        jogador, que nunca é o seu nome, e o envia ao Google Analytics e à Tenjin (seção 2). As
+        versão do Google Play usa também a Tenjin (seção 3.6). A partir da versão 1.4.0, o jogo
+        vende Cannoli, pacotes e ofertas pelo Google Play, e o RevenueCat registra as compras
+        (seção 3.5). O jogo cria um código aleatório de jogador, que nunca é o seu nome, e o envia
+        ao Google Analytics, à Tenjin e ao RevenueCat (seção 2). As
         versões 1.2.1 e anteriores usavam também o AppsFlyer e a mediação de anúncios da Appodeal,
         com as redes de anúncios dela (seções 3.9 e 3.10). Não vendemos dados.
       </div>
@@ -52,21 +55,24 @@
         O perfil do jogo é salvo num arquivo no armazenamento interno do app e não é enviado a nós.
         Ele contém um apelido (o seu nome do Play Games, se você entrar no Play Games, ou então um
         gerado pelo jogo, por exemplo "Cozinheiro 1234"), o código de jogador descrito abaixo,
-        moedas e Cannoli (moedas do jogo, sem valor em dinheiro), personagens, melhorias, conquistas,
-        missões, recordes e as configurações (volume da música e dos efeitos, controle, tremor de
-        tela, números de dano). Desinstalar o jogo apaga esse arquivo.
+        moedas e Cannoli (moedas do jogo, que não voltam a ser dinheiro), personagens, melhorias,
+        conquistas, missões, recordes e as configurações (volume da música e dos efeitos, controle,
+        tremor de tela, números de dano). A partir da versão 1.4.0, ele guarda também as compras já
+        creditadas a você (um identificador de cada compra e o produto dela) e as reembolsadas,
+        para que nenhuma compra seja creditada duas vezes. Desinstalar o jogo apaga esse arquivo.
       </p>
       <p>
         <strong>O código de jogador.</strong> A partir da versão seguinte à 1.2.1, o perfil guarda
         também um código de jogador: um código aleatório (um UUID versão 4) que o jogo cria no seu
         aparelho e salva no perfil. Ele não é o seu nome, não é feito a partir de nenhum dado seu e
-        não aparece na tela. O jogo o envia ao Google Analytics como ID de usuário (seção 3.2) e à
-        Tenjin como ID de usuário do cliente (seção 3.6), para que os dados do mesmo jogador sejam
-        contados juntos. Ele vai também com o seu perfil para o Play Games (seção 3.4): se você
+        não aparece na tela. O jogo o envia ao Google Analytics como ID de usuário (seção 3.2), à
+        Tenjin como ID de usuário do cliente (seção 3.6) e, a partir da versão 1.4.0, ao RevenueCat
+        como App User ID (seção 3.5), para que os dados do mesmo jogador sejam contados juntos e as
+        suas compras acompanhem você. Ele vai também com o seu perfil para o Play Games (seção 3.4): se você
         recuperar o progresso em outro celular, o código da cópia recuperada substitui o do
         celular, e você é o mesmo jogador nos dois. Se você reinstalar o jogo sem o Play Games, ele
         cria um código novo. O jogo nunca envia o seu apelido ao Analytics, ao Crashlytics, à
-        Tenjin nem aos anúncios.
+        Tenjin, ao RevenueCat nem aos anúncios.
       </p>
       <p>
         Se o Backup do Android estiver ligado no seu aparelho, o Android pode copiar esse arquivo
@@ -76,8 +82,9 @@
 
       <h2>3. Dados tratados por serviços de terceiros</h2>
       <p>
-        Os serviços de 3.1 a 3.5 e o de 3.7 são do Google, e o de 3.6 é da Tenjin. Eles recebem os
-        dados diretamente do aparelho. Os do Google os tratam também conforme a
+        Os serviços de 3.1 a 3.4 e o de 3.7 são do Google, e o de 3.6 é da Tenjin. As compras
+        (3.5) são processadas pelo Google Play e registradas pelo RevenueCat. Esses serviços
+        recebem os dados diretamente do aparelho. Os do Google os tratam também conforme a
         <a href="https://policies.google.com/privacy?hl=pt-BR">Política de Privacidade do Google</a>
         e
         <a href="https://policies.google.com/technologies/partner-sites?hl=pt-BR"
@@ -112,7 +119,11 @@
         primeira vitória), os anúncios recompensados oferecidos, mostrados e assistidos e o
         desempenho (quadros por segundo e travadas). De cada anúncio mostrado, registra também a
         rede de anúncios, o valor que o anunciante pagou por ele (você não paga nada), a unidade do
-        anúncio e o lugar do jogo onde ele apareceu. O Analytics também coleta, sozinho: um
+        anúncio e o lugar do jogo onde ele apareceu. A partir da versão 1.4.0, registra também as
+        compras: o produto e como a compra terminou (concluída, pendente, cancelada ou com falha),
+        os reembolsos, as ofertas mostradas e os Cannoli que uma compra deu, e o Analytics registra
+        sozinho cada compra do Google Play (produto, preço, valor, moeda e quantidade). O Analytics
+        também coleta, sozinho: um
         identificador de instância do app, o modelo do aparelho, versão do Android e do jogo,
         idioma, país e região aproximados (derivados do endereço IP, que o Analytics mascara), data
         da primeira abertura, sessões, telas vistas e tempo de uso. Usamos isso para balancear a
@@ -178,11 +189,35 @@
         dados salvos do jogo nas configurações do app Play Games ou na sua Conta Google.
       </p>
 
-      <h3>3.5 Compras</h3>
+      <h3>3.5 Compras (Google Play e RevenueCat)</h3>
       <p>
-        Hoje o jogo não vende nada. Se um dia houver compras no app, elas serão processadas pelo
-        Google Play: nós não recebemos dados de cartão nem de pagamento, e esta política será
-        atualizada antes.
+        A partir da versão 1.4.0, o jogo baixado do Google Play vende, por dinheiro de verdade,
+        pacotes de Cannoli, um kit inicial, ofertas por tempo limitado e o cofrinho. O Google Play
+        processa o pagamento conforme os termos dele: nem nós nem o jogo recebemos os dados do seu
+        cartão ou do pagamento.
+      </p>
+      <p>
+        Para registrar as compras e entregar o que você comprou, também em outro celular, o jogo usa
+        o RevenueCat, da RevenueCat, Inc. (Estados Unidos), que recebe as compras do jogo e as
+        confere com o Google Play. O RevenueCat recebe: o código de jogador (seção 2), como App
+        User ID; o seu histórico de compras no jogo (o que você comprou, quando, por quanto e se
+        foi reembolsado); e o idioma do aparelho e a moeda dos preços. O RevenueCat não coleta a
+        sua localização. O jogo não envia ao RevenueCat seu apelido, e-mail nem telefone.
+      </p>
+      <p>
+        Onde a medição é permitida, como para a Tenjin (seção 3.8), o jogo passa também ao
+        RevenueCat o identificador de instalação da Tenjin, o ID de publicidade do Android, o
+        endereço IP e o modelo do aparelho e a versão do Android, para que o RevenueCat envie as
+        suas compras à Tenjin (seção 3.6). Se você recusar ou retirar esse consentimento, o jogo
+        apaga do seu registro no RevenueCat o identificador da Tenjin, o ID de publicidade e o
+        endereço IP, e o RevenueCat deixa de enviar as suas compras à Tenjin; o modelo do aparelho e
+        a versão do Android ficam, e não identificam ninguém.
+      </p>
+      <p>
+        O RevenueCat trata esses dados como operador, por nossa conta, conforme a
+        <a href="https://www.revenuecat.com/privacy">política de privacidade dele</a>. Ele começa
+        depois que a plataforma de mensagens do Google responde, qualquer que seja a sua escolha
+        (seção 3.8): sem ele, o jogo não consegue vender nem entregar uma compra.
       </p>
 
       <h3>3.6 Tenjin (de qual anúncio veio a instalação)</h3>
@@ -203,6 +238,13 @@
         de cada anúncio que você assiste, a rede de anúncios, o valor que o anunciante pagou (você
         não paga nada), a moeda, a unidade do anúncio e a precisão desse valor. O jogo não envia à
         Tenjin seu apelido, e-mail nem telefone.
+      </p>
+      <p>
+        A partir da versão 1.4.0, a Tenjin recebe também as suas compras, vindas do RevenueCat
+        (seção 3.5) e não do jogo: cada compra e a receita dela, com o ID de publicidade e, quando o
+        jogo os definiu, o identificador de instalação da Tenjin e o endereço IP. O RevenueCat só
+        as envia quando o seu registro tem o ID de publicidade, ou seja, onde a medição é
+        permitida: as compras de quem recusou nunca chegam à Tenjin.
       </p>
       <p>
         A Tenjin trata esses dados como operadora e prestadora de serviço, por nossa conta,
@@ -242,16 +284,19 @@
         Quando o jogo abre, em todos os países, ele inicia o Crashlytics, o identificador de
         instalação do Firebase (seção 3.1) e o Play Games (seção 3.4). Depois, pergunta à
         plataforma de mensagens do Google (UMP) qual é o seu consentimento. Até o UMP responder, o
-        Analytics não coleta nada, a Tenjin não começa, o Remote Config não busca nada e nenhum
-        anúncio é pedido. Depois da resposta, a partir da versão seguinte à 1.2.1:
+        Analytics não coleta nada, a Tenjin e o RevenueCat não começam, o Remote Config não busca
+        nada e nenhum anúncio é pedido. Depois da resposta, a partir da versão seguinte à 1.2.1, e
+        com o RevenueCat a partir da versão 1.4.0:
       </p>
       <ul>
         <li>
           No Espaço Econômico Europeu, Reino Unido e Suíça, onde a lei exige consentimento, a
           mensagem do Google pede a sua escolha, e ela decide: o Analytics, com o código de
-          jogador, coleta conforme essa escolha (seção 3.2); a Tenjin começa, e o Remote Config
-          busca os ajustes, só se você aceitar a análise (seções 3.6 e 3.7); e os anúncios podem
-          começar depois que você responde, conforme a sua escolha permitir (seção 3.3).
+          jogador, coleta conforme essa escolha (seção 3.2); a Tenjin começa, o Remote Config busca
+          os ajustes e o RevenueCat recebe os identificadores para a Tenjin só se você aceitar a
+          análise (seções 3.5, 3.6 e 3.7); o próprio RevenueCat começa qualquer que seja a sua
+          escolha, para você poder comprar; e os anúncios podem começar depois que você responde,
+          conforme a sua escolha permitir (seção 3.3).
         </li>
         <li>
           Nos outros lugares, como o Brasil, você não é perguntado: quando a plataforma do Google
@@ -406,6 +451,11 @@
             <td>Execução do serviço que você pediu (art. 7º, V / art. 6(1)(b))</td>
           </tr>
           <tr>
+            <td>Vender, entregar e restaurar compras e tratar reembolsos</td>
+            <td>Google Play; RevenueCat, com o código de jogador e o histórico de compras</td>
+            <td>Execução do contrato que você fez (art. 7º, V / art. 6(1)(b))</td>
+          </tr>
+          <tr>
             <td>Corrigir erros e travadas</td>
             <td>Crashlytics</td>
             <td>Legítimo interesse (art. 7º, IX / art. 6(1)(f))</td>
@@ -435,8 +485,9 @@
           <tr>
             <td>Medir de qual anúncio veio a instalação e avaliar as campanhas do jogo</td>
             <td>
-              Tenjin, com o código de jogador; nas versões 1.1.0 a 1.2.1, AppsFlyer; Analytics com
-              o ID de publicidade, vinculado ao Google Ads
+              Tenjin, com o código de jogador e, a partir da versão 1.4.0, as compras que o
+              RevenueCat envia a ela com o ID de publicidade; nas versões 1.1.0 a 1.2.1, AppsFlyer;
+              Analytics com o ID de publicidade, vinculado ao Google Ads
             </td>
             <td>
               Legítimo interesse; no EEE, Reino Unido e Suíça, consentimento (art. 6(1)(a))
@@ -470,7 +521,9 @@
         Os serviços do Google podem tratar dados em servidores fora do Brasil, inclusive nos Estados
         Unidos. Essas transferências seguem as garantias adotadas pelo Google, como cláusulas
         contratuais padrão (art. 33 da LGPD e art. 46 do GDPR). A Tenjin trata os dados nos Estados
-        Unidos, em servidores da Amazon Web Services. Nas versões anteriores (seções 3.9 e 3.10), o
+        Unidos, em servidores da Amazon Web Services. A RevenueCat, Inc. fica nos Estados Unidos, e a
+        política dela diz que os dados que ela coleta ficam na Amazon Web Services, nos Estados
+        Unidos. Nas versões anteriores (seções 3.9 e 3.10), o
         AppsFlyer também pode tratar dados fora do Brasil, inclusive nos Estados Unidos, com
         cláusulas contratuais padrão, e a Appodeal e as redes de anúncios da seção 3.10 também
         podem tratar dados fora do Brasil, inclusive nos Estados Unidos: as políticas delas
@@ -497,6 +550,11 @@
         <li>
           Dados da Tenjin: a política da Tenjin não define um prazo. Você pode pedir que sejam
           apagados (seção 8).
+        </li>
+        <li>
+          Dados do RevenueCat: pela política de retenção do RevenueCat, que não define um prazo.
+          Você pode pedir que sejam apagados (seção 8). O Google Play guarda o próprio registro das
+          suas compras, conforme os termos do Google.
         </li>
         <li>
           Jogos salvos do Play Games, com o código de jogador, e conquistas: até você apagá-los ou
@@ -531,6 +589,13 @@
         </li>
         <li>Play Games: apague os dados do jogo no app Play Games ou na Conta Google.</li>
         <li>
+          RevenueCat: escreva para nós com o número do pedido do Google Play de uma das suas compras
+          (ele começa com "GPA." e está no e-mail de recibo que o Google Play envia): o código de
+          jogador não aparece no jogo, então é assim que achamos o seu registro. Nós o apagamos no
+          RevenueCat. Apagar não cancela nem reembolsa uma compra: o reembolso se pede ao Google
+          Play.
+        </li>
+        <li>
           Qualquer outro pedido: escreva para
           <a href="mailto:whalecoderz@gmail.com">whalecoderz@gmail.com</a>. Respondemos em até 15 dias.
           Como não temos cadastro, podemos pedir informações que ajudem a localizar os dados (por
@@ -554,7 +619,8 @@
         Config (<a href="https://firebase.google.com/docs/android/play-data-disclosure">fonte</a>),
         e pelo Play Games (<a href="https://developer.android.com/games/pgs/data-collection"
           >fonte</a
-        >), com HTTPS. Nas versões 1.1.0 a 1.2.1, os dados enviados ao AppsFlyer também viajam
+        >), com HTTPS. O RevenueCat diz que os dados do app viajam protegidos com TLS
+        (<a href="https://www.revenuecat.com/privacy">fonte</a>). Nas versões 1.1.0 a 1.2.1, os dados enviados ao AppsFlyer também viajam
         criptografados (HTTPS). Nem toda rede de anúncios diz que criptografa os dados em trânsito,
         então isso não vale para a Appodeal e as redes dela nas versões 1.2.0 e 1.2.1. O perfil fica
         no armazenamento privado do app, que outros apps não leem. Nenhum sistema é totalmente
